@@ -20,7 +20,7 @@ projetada para ajudar voce a organizar seu dia a dia com facilidade.
 
 <div align="center">
 
-*Em breve...*
+![preview do projeto](./src/assets/preview.png)
 
 </div>
 
